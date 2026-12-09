@@ -320,6 +320,76 @@
 }
 
 /* ========================================================================
+   Log — client review
+   ======================================================================== */
+
+.log-section {
+    padding: 3rem 2rem;
+}
+
+.log-entry {
+    margin: 32px 0 0;
+    max-width: 52rem;
+}
+
+.log-quote {
+    margin: 0;
+    padding: 0;
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(1.15rem, 2vw, 1.6rem);
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.log-quote p {
+    margin: 0 0 0.55em;
+    color: var(--surface-text);
+    text-wrap: pretty;
+}
+
+@media (max-width: 600px) {
+    .log-source {
+        flex-direction: column;
+    }
+
+    .log-sep {
+        display: none;
+    }
+}
+
+.log-source {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px dashed var(--border-subtle);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+
+.log-name {
+    color: var(--signal);
+}
+
+.log-sep {
+    color: var(--depth-text);
+}
+
+.log-org {
+    color: var(--depth-text);
+    text-decoration: none;
+}
+
+.log-org:hover,
+.log-org:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* ========================================================================
    Diagnostic / Offer
    ======================================================================== */
 
